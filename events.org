@@ -1,0 +1,13 @@
+| Event name                              | Date                                | Location   |
+|-----------------------------------------+-------------------------------------+------------|
+| [[https://conference.opensource.lu][Luxembourg Open Source Conference]]       | <2025-10-01 mer.>                   | Luxembourg |
+| [[https://events.drupal.org/vienna2025][DrupaCon]]                                | <2025-10-14 mar.>                   | Vienna     |
+| [[https://openforumeurope.org/event/solving-the-standardisation-dilemma][Solving the Standardisation Dilemma]]     | <2025-10-22 mer.>                   | Brussels   |
+| [[https://www.eclipse-foundation.events/event/Code-and-compliance-Community-Day-2025/summary][EF Code & Compliance Community Days]]     | <2025-10-22 mer.>-<2025-10-23 jeu.> | Brussels   |
+| [[https://openforumeurope.org/event/ofe-capital-series-denmark][OFE Capital Series]]                      | <2025-10-23 jeu.>                   | Denmark    |
+| [[https://openforumeurope.org/event/ofe-capital-series-denmark][Denmark Capital Series]]                  | <2025-10-23 jeu.>                   | Denmark    |
+| [[https://events.linuxfoundation.org/lf-europe-member-summit][LF Member Summit]]                        | <2025-10-28 mar.>                   | Ghent      |
+| [[https://events.linuxfoundation.org/lf-europe-roadshow-regulation][LF Roadshow]]                             | <2025-10-29 mer.>                   | Ghent      |
+| [[https://digitalresilienceforum.com][Digital Resilience Forum]]                | <2025-10-29 mer.>                   | Madrid     |
+| [[https://www.ceps.eu/ceps-events/the-european-open-source-security-forum][The European Open Source Security Forum]] | <2025-10-30 jeu.>                   | Brussels   |
+| [[https://numerique-en-communs.fr][Numerique en communs]]                    | <2025-10-30 jeu.>                   | Strasbourg |
