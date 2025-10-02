@@ -1,0 +1,6 @@
+| [[https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/14593-European-Innovation-Act_en][EU Innovation Act]]                   | <2025-10-03 ven.> |
+| [[https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/14622-Digital-Fairness-Act_en][Digital Fairness Act]]                | <2025-10-09 jeu.> |
+| [[https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/7568284-Digital-package-digital-omnibus-_en][Digital Omnibus AI Simplification]]   | <2025-10-14 mar.> |
+| [[https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/14842-Evaluation-and-Revision-of-the-Chips-Act-Chips-Act-20-_en][Chips Act 2.0]]                       | <2025-11-28 ven.> |
+| [[https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/14511-Standardisation-Regulation-revision_en][Standardisation Regulation]]          | <2025-12-17 mer.> |
+| [[https://ec.europa.eu/eusurvey/runner/NextGenerationEIFConsultation2025][European Interoperability Framework]] | N/A               |
