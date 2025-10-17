@@ -1,20 +1,21 @@
-| Event name                                   | Date                                | Location      |
-|----------------------------------------------+-------------------------------------+---------------|
-| [[https://conference.opensource.lu][Luxembourg Open Source Conference]]            | <2025-10-01 mer.>                   | Luxembourg    |
-| [[https://2025.allthingsopen.org/][All Things Open]]                              | <2025-10-12 dim.>-<2025-10-14 mar.> | Raleigh       |
-| [[https://events.drupal.org/vienna2025][DrupaCon]]                                     | <2025-10-14 mar.>                   | Vienna        |
-| [[https://summit2025.openinfra.org/][OpenInfra Summit]]                             | <2025-10-17 ven.>-<2025-10-19 dim.> | Paris         |
-| [[https://events.linuxfoundation.org/open-source-ai-week/][Open Source AI Week]]                          | <2025-10-18 sam.>-<2025-10-26 dim.> | San Francisco |
-| [[https://openforumeurope.org/event/solving-the-standardisation-dilemma][Solving the Standardisation Dilemma]]          | <2025-10-22 mer.>                   | Brussels      |
-| [[https://www.eclipse-foundation.events/event/Code-and-compliance-Community-Day-2025/summary][EF Code & Compliance Community Days]]          | <2025-10-22 mer.>-<2025-10-23 jeu.> | Brussels      |
-| [[https://luma.com/2dgwrfw3][An Evening of Open: Science, Software and AI]] | <2025-10-23 jeu.>                   | San Francisco |
-| [[https://openforumeurope.org/event/ofe-capital-series-denmark][OFE Capital Series]]                           | <2025-10-23 jeu.>                   | Denmark       |
-| [[https://openforumeurope.org/event/ofe-capital-series-denmark][Denmark Capital Series]]                       | <2025-10-23 jeu.>                   | Denmark       |
-| [[https://events.linuxfoundation.org/lf-europe-member-summit][LF Member Summit]]                             | <2025-10-28 mar.>                   | Ghent         |
-| [[https://events.linuxfoundation.org/lf-europe-roadshow-regulation][LF Roadshow]]                                  | <2025-10-29 mer.>                   | Ghent         |
-| [[https://digitalresilienceforum.com][Digital Resilience Forum]]                     | <2025-10-29 mer.>                   | Madrid        |
-| [[https://events.linuxfoundation.org/lf-europe-roadshow-regulation/][The Linux Foundation Europe Roadshow]]         | <2025-10-29 mer.>                   | Brussels      |
-| [[https://www.ceps.eu/ceps-events/the-european-open-source-security-forum][The European Open Source Security Forum]]      | <2025-10-30 jeu.>                   | Brussels      |
-| [[https://numerique-en-communs.fr][Numerique en communs]]                         | <2025-10-30 jeu.>                   | Strasbourg    |
-| [[https://www.sfscon.it/][SFSCON]]                                       | <2025-11-07 ven.>-<2025-11-08 sam.> | Bolzano       |
-| [[https://amm25.digitalpublicgoods.net/][DPGA Annual Members Meeting]]                  | <2025-11-24 lun.>-<2025-11-26 mer.> | Brasilia      |
+| Event name                                   | Date                                | Location      | CfP                     |
+|----------------------------------------------+-------------------------------------+---------------+-------------------------|
+| [[https://conference.opensource.lu][Luxembourg Open Source Conference]]            | <2025-10-01 mer.>                   | Luxembourg    |                         |
+| [[https://2025.allthingsopen.org/][All Things Open]]                              | <2025-10-12 dim.>-<2025-10-14 mar.> | Raleigh       |                         |
+| [[https://events.drupal.org/vienna2025][DrupaCon]]                                     | <2025-10-14 mar.>                   | Vienna        |                         |
+| [[https://summit2025.openinfra.org/][OpenInfra Summit]]                             | <2025-10-17 ven.>-<2025-10-19 dim.> | Paris         |                         |
+| [[https://events.linuxfoundation.org/open-source-ai-week/][Open Source AI Week]]                          | <2025-10-18 sam.>-<2025-10-26 dim.> | San Francisco |                         |
+| [[https://openforumeurope.org/event/solving-the-standardisation-dilemma][Solving the Standardisation Dilemma]]          | <2025-10-22 mer.>                   | Brussels      |                         |
+| [[https://www.eclipse-foundation.events/event/Code-and-compliance-Community-Day-2025/summary][EF Code & Compliance Community Days]]          | <2025-10-22 mer.>-<2025-10-23 jeu.> | Brussels      |                         |
+| [[https://luma.com/2dgwrfw3][An Evening of Open: Science, Software and AI]] | <2025-10-23 jeu.>                   | San Francisco |                         |
+| [[https://openforumeurope.org/event/ofe-capital-series-denmark][OFE Capital Series]]                           | <2025-10-23 jeu.>                   | Denmark       |                         |
+| [[https://openforumeurope.org/event/ofe-capital-series-denmark][Denmark Capital Series]]                       | <2025-10-23 jeu.>                   | Denmark       |                         |
+| [[https://events.linuxfoundation.org/lf-europe-member-summit][LF Member Summit]]                             | <2025-10-28 mar.>                   | Ghent         |                         |
+| [[https://events.linuxfoundation.org/lf-europe-roadshow-regulation][LF Roadshow]]                                  | <2025-10-29 mer.>                   | Ghent         |                         |
+| [[https://digitalresilienceforum.com][Digital Resilience Forum]]                     | <2025-10-29 mer.>                   | Madrid        |                         |
+| [[https://events.linuxfoundation.org/lf-europe-roadshow-regulation/][The Linux Foundation Europe Roadshow]]         | <2025-10-29 mer.>                   | Brussels      |                         |
+| [[https://www.ceps.eu/ceps-events/the-european-open-source-security-forum][The European Open Source Security Forum]]      | <2025-10-30 jeu.>                   | Brussels      |                         |
+| [[https://numerique-en-communs.fr][Numerique en communs]]                         | <2025-10-30 jeu.>                   | Strasbourg    |                         |
+| [[https://www.sfscon.it/][SFSCON]]                                       | <2025-11-07 ven.>-<2025-11-08 sam.> | Bolzano       |                         |
+| [[https://amm25.digitalpublicgoods.net/][DPGA Annual Members Meeting]]                  | <2025-11-24 lun.>-<2025-11-26 mer.> | Brasilia      |                         |
+| FOSS Backstage 20226                         | <2026-03-16 lun.>-<2026-03-17 mar.> | Berlin        | <2025-10-27 lun. 23:59> |
