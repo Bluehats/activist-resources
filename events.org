@@ -18,5 +18,6 @@
 | [[https://numerique-en-communs.fr][Numerique en communs]]                         | <2025-10-30 jeu.>                   | Strasbourg    |                         |
 | [[https://www.sfscon.it/][SFSCON]]                                       | <2025-11-07 ven.>-<2025-11-08 sam.> | Bolzano       |                         |
 | [[https://amm25.digitalpublicgoods.net/][DPGA Annual Members Meeting]]                  | <2025-11-24 lun.>-<2025-11-26 mer.> | Brasilia      |                         |
-| [[https://www.eclipse-foundation.events/event/code-compliance-2026/summary][{Code & Compliance}]]                          | <2026-01-26 lun.>                   | Bruxelles     | <2025-11-25 mar. 23:59>                        |
+| [[https://www.eclipse-foundation.events/event/code-compliance-2026/summary][{Code & Compliance}]]                          | <2026-01-26 lun.>                   | Bruxelles     | <2025-11-25 mar. 23:59> |
 | FOSS Backstage 20226                         | <2026-03-16 lun.>-<2026-03-17 mar.> | Berlin        | <2025-10-27 lun. 23:59> |
+| [[https://openchainproject.org/news/2025/02/20/openchain-and-friends-stuttgart][OpenChain and Friends]]                        | <2026-04-07 mar.>-<2026-04-09 jeu.> | Stuttgart     |                         |
